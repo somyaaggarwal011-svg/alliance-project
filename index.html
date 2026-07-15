@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alliance University Portal - Premium academic programs, research excellence, modern campus life, hostels, placements, and interactive student/faculty portal.">
+    <title>Alliance University | Premium Higher Education</title>
+    <!-- Google Fonts: Poppins (Headers) and Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+    <!-- Top Bar for Announcement/Emergency -->
+    <div class="top-announcement-bar">
+        <div class="container announcement-content">
+            <span class="announcement-tag">Notice</span>
+            <p class="announcement-text">Admissions open for the Academic Session 2026-27. Apply now to secure your seat!</p>
+            <a href="#/admissions" class="announcement-link">Learn More &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="main-header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="#/" class="logo-container">
+                <svg class="logo-icon" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="4"/>
+                    <path d="M25 7L13 22H37L25 7Z" fill="currentColor"/>
+                    <rect x="19" y="22" width="12" height="18" fill="currentColor"/>
+                    <path d="M25 15L21 22H29L25 15Z" fill="#FFF"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">ALLIANCE</span>
+                    <span class="logo-subtitle">UNIVERSITY</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links-wrapper">
+                <ul class="nav-links">
+                    <li><a href="#/" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#/about" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#/academics" class="nav-link" data-page="academics">Academics</a></li>
+                    <li><a href="#/admissions" class="nav-link" data-page="admissions">Admissions</a></li>
+                    <li><a href="#/faculty" class="nav-link" data-page="faculty">Faculty</a></li>
+                    <li><a href="#/hostel" class="nav-link" data-page="hostel">Hostels</a></li>
+                    <li><a href="#/placements" class="nav-link" data-page="placements">Placements</a></li>
+                    <li><a href="#/research" class="nav-link" data-page="research">Research</a></li>
+                    <li><a href="#/gallery" class="nav-link" data-page="gallery">Gallery</a></li>
+                    <li><a href="#/news" class="nav-link" data-page="news">News</a></li>
+                    <li><a href="#/contact" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Call to Action Buttons -->
+            <div class="header-actions">
+                <a href="#/portal" class="btn btn-outline btn-sm portal-btn" id="header-portal-btn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <span>Portal Login</span>
+                </a>
+                <a href="#/apply" class="btn btn-primary btn-sm nav-apply-btn">Apply Now</a>
+                
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer">
+        <div class="mobile-drawer-header">
+            <a href="#/" class="logo-container">
+                <svg class="logo-icon" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="4"/>
+                    <path d="M25 7L13 22H37L25 7Z" fill="currentColor"/>
+                    <rect x="19" y="22" width="12" height="18" fill="currentColor"/>
+                    <path d="M25 15L21 22H29L25 15Z" fill="#FFF"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">ALLIANCE</span>
+                    <span class="logo-subtitle">UNIVERSITY</span>
+                </div>
+            </a>
+            <button class="mobile-drawer-close" aria-label="Close Menu">&times;</button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#/" class="mobile-nav-link" data-page="home">Home</a></li>
+            <li><a href="#/about" class="mobile-nav-link" data-page="about">About</a></li>
+            <li><a href="#/academics" class="mobile-nav-link" data-page="academics">Academics</a></li>
+            <li><a href="#/admissions" class="mobile-nav-link" data-page="admissions">Admissions</a></li>
+            <li><a href="#/faculty" class="mobile-nav-link" data-page="faculty">Faculty</a></li>
+            <li><a href="#/hostel" class="mobile-nav-link" data-page="hostel">Hostels</a></li>
+            <li><a href="#/placements" class="mobile-nav-link" data-page="placements">Placements</a></li>
+            <li><a href="#/research" class="mobile-nav-link" data-page="research">Research</a></li>
+            <li><a href="#/gallery" class="mobile-nav-link" data-page="gallery">Gallery</a></li>
+            <li><a href="#/news" class="mobile-nav-link" data-page="news">News</a></li>
+            <li><a href="#/contact" class="mobile-nav-link" data-page="contact">Contact</a></li>
+            <li class="mobile-action-item"><a href="#/portal" class="mobile-nav-link portal-btn-mobile">Portal Login</a></li>
+            <li class="mobile-action-item"><a href="#/apply" class="btn btn-primary w-full text-center">Apply Now</a></li>
+        </ul>
+    </div>
+    <div class="mobile-drawer-overlay"></div>
+
+    <!-- Main Content Mount Point -->
+    <main id="app-content">
+        <div class="page-loader-wrapper">
+            <div class="page-loader"></div>
+        </div>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+        <div class="container footer-grid">
+            <!-- Col 1: About -->
+            <div class="footer-col footer-brand">
+                <a href="#/" class="logo-container footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="4"/>
+                        <path d="M25 7L13 22H37L25 7Z" fill="currentColor"/>
+                        <rect x="19" y="22" width="12" height="18" fill="currentColor"/>
+                        <path d="M25 15L21 22H29L25 15Z" fill="#FFF"/>
+                    </svg>
+                    <div class="logo-text">
+                        <span class="logo-title text-light">ALLIANCE</span>
+                        <span class="logo-subtitle text-light">UNIVERSITY</span>
+                    </div>
+                </a>
+                <p class="footer-desc">A world-class university committed to teaching, research, and service. Nurturing future leaders since 1997.</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Col 2: Academic Links -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Academic Divisions</h4>
+                <ul class="footer-links">
+                    <li><a href="#/academics?school=asob">Alliance School of Business</a></li>
+                    <li><a href="#/academics?school=asoe">Alliance College of Engineering</a></li>
+                    <li><a href="#/academics?school=asol">Alliance School of Law</a></li>
+                    <li><a href="#/academics?school=asla">Alliance School of Liberal Arts</a></li>
+                    <li><a href="#/research">Research Centers</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Quick Links -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#/about">About Alliance</a></li>
+                    <li><a href="#/admissions">Admissions 2026</a></li>
+                    <li><a href="#/hostel">Hostels & Boarding</a></li>
+                    <li><a href="#/placements">Careers & Placements</a></li>
+                    <li><a href="#/news">Calendar & Announcements</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Contact & Info -->
+            <div class="footer-col footer-contact-col">
+                <h4 class="footer-heading">Contact Details</h4>
+                <p class="footer-contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Chikkahagade Cross, Chandapura - Anekal Main Road, Bengaluru, Karnataka 562106</span>
+                </p>
+                <p class="footer-contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>+91 80 4607 5400 / 5100</span>
+                </p>
+                <p class="footer-contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <span>admissions@alliance.edu.in</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p class="copyright">&copy; 2026 Alliance University. All Rights Reserved. Designed for premium experience.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Anti-Ragging</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Logic Scripts -->
+    <script src="js/db.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/portal.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
